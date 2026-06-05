@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account Settings</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <h1>Account Settings</h1>
+        <p>Manage your company profile and security credentials</p>
+      </header>
+
+      <div class="layout">
+        <section class="card profile-card">
+          <div class="card-title-row">
+            <span class="badge">Customer Portal</span>
+            <h2>Company Profile</h2>
+          </div>
+
+          <label class="logo-upload" for="logo">
+            <input id="logo" type="file" hidden />
+            <div class="logo-mark">PF</div>
+            <p>Click or drag to update logo</p>
+          </label>
+
+          <form class="form-grid" action="#" method="post">
+            <div class="field">
+              <label>Company Name *</label>
+              <input type="text" value="NINE STAR CARGO" />
+            </div>
+            <div class="field">
+              <label>Owner Name *</label>
+              <input type="text" value="Mr. Rajesh Hamal" />
+            </div>
+
+            <div class="field">
+              <label>Customer Code</label>
+              <input type="text" value="PFC-9823" />
+            </div>
+            <div class="field status-field">
+              <label>Status</label>
+              <span class="pill">Active / Premium</span>
+            </div>
+
+            <div class="field">
+              <label>Company PAN/VAT *</label>
+              <input type="text" value="1234567890" />
+            </div>
+            <div class="field">
+              <label>Email Address *</label>
+              <input type="email" value="info@ninestarcargo.com" />
+            </div>
+
+            <div class="field">
+              <label>Country</label>
+              <select>
+                <option>Nepal</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>State</label>
+              <input type="text" value="Bagmati Province" />
+            </div>
+
+            <div class="field">
+              <label>City</label>
+              <input type="text" value="Kathmandu" />
+            </div>
+            <div class="field">
+              <label>Zip Code</label>
+              <input type="text" value="44600" />
+            </div>
+
+            <div class="field full-width">
+              <label>Address Line 1</label>
+              <input type="text" value="New Baneshwor, Plaza Complex" />
+            </div>
+            <div class="field full-width">
+              <label>Address Line 2</label>
+              <input type="text" value="3rd Floor, Cargo Wing" />
+            </div>
+          </form>
+        </section>
+
+        <aside class="sidebar">
+          <section class="card">
+            <h2>Security &amp; Password</h2>
+            <form class="stack-form" action="#" method="post">
+              <div class="field">
+                <label>Current Password</label>
+                <input type="password" placeholder="Enter current password" />
+              </div>
+              <div class="field">
+                <label>New Password</label>
+                <input type="password" placeholder="Min. 8 characters" />
+              </div>
+              <div class="field">
+                <label>Confirm New Password</label>
+                <input type="password" placeholder="Re-enter new password" />
+              </div>
+              <button type="submit" class="btn-primary">Submit Password Update</button>
+            </form>
+          </section>
+
+          <section class="card summary-card">
+            <h2>Account Summary</h2>
+            <dl>
+              <div><dt>Customer Code</dt><dd>PFC-9823</dd></div>
+              <div><dt>PAN/VAT</dt><dd>1234567890</dd></div>
+              <div><dt>Max Users</dt><dd>12</dd></div>
+              <div><dt>2FA Status</dt><dd><span class="pill muted">Enabled</span></dd></div>
+            </dl>
+          </section>
+
+          <section class="card">
+            <h2>Notification Settings</h2>
+            <form class="checks" action="#" method="post">
+              <label><input type="checkbox" checked /> Email alerts for profile updates</label>
+              <label><input type="checkbox" /> SMS for security changes</label>
+              <label><input type="checkbox" checked /> Order status notifications</label>
+              <small>Last password change: 45 days ago</small>
+            </form>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>
